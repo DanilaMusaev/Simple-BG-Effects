@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Weather BG Effects</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <svg style="position: absolute; width: 0; height: 0; overflow: hidden">
+            <symbol id="thunder-cloud" viewBox="0 0 150 150">
+                <g>
+                    <path
+                        d="M75 15.3398C85.8617 15.3398 95.3659 18.7895 103.596 25.71C111.852 32.6524 116.978 41.2401 119.035 51.5254L119.334 53.0195L120.854 53.1279C128.558 53.6783 134.971 56.7277 140.189 62.3125C145.407 67.8966 148 74.4879 148 82.1875C148 90.2434 145.14 97.1101 139.357 102.893C133.575 108.675 126.708 111.535 118.652 111.535H37.5C27.6792 111.535 19.3498 108.084 12.4004 101.135C5.45098 94.1854 2 85.8559 2 76.0352C2 66.7567 5.04419 58.8442 11.1426 52.1914C17.2619 45.5158 24.7231 41.7427 33.6055 40.8174L34.6963 40.7041L35.1875 39.7227C38.9279 32.2419 44.3367 26.3202 51.4424 21.9258C58.5385 17.5374 66.3757 15.3398 75 15.3398Z"
+                        fill="url(#paint0_linear_79_2)"
+                        stroke="url(#paint1_linear_79_2)"
+                    />
+                    <defs>
+                        <linearGradient
+                            id="paint0_linear_79_2"
+                            x1="67.5"
+                            y1="12.8125"
+                            x2="118"
+                            y2="113.438"
+                            gradientUnits="userSpaceOnUse"
+                        >
+                            <stop offset="0.440026" stop-color="#3E5561" />
+                            <stop offset="1" stop-color="#2D3D46" />
+                        </linearGradient>
+                        <linearGradient
+                            id="paint1_linear_79_2"
+                            x1="61"
+                            y1="18.4375"
+                            x2="108"
+                            y2="113.438"
+                            gradientUnits="userSpaceOnUse"
+                        >
+                            <stop stop-color="#4B6E7C" />
+                            <stop offset="1" stop-color="#38535D" />
+                        </linearGradient>
+                    </defs>
+                </g>
+            </symbol>
+            <symbol id="cloudy-cloud" viewBox="0 0 150 150">
+                <g>
+                    <path
+                        d="M75 26.9023C85.8617 26.9023 95.3659 30.352 103.596 37.2725C111.852 44.2149 116.978 52.8026 119.035 63.0879L119.334 64.582L120.854 64.6904C128.558 65.2408 134.971 68.2902 140.189 73.875C145.407 79.4591 148 86.0504 148 93.75C148 101.806 145.14 108.673 139.357 114.455C133.575 120.238 126.708 123.098 118.652 123.098H37.5C27.6792 123.098 19.3498 119.647 12.4004 112.697C5.45098 105.748 2 97.4184 2 87.5977C2 78.3192 5.04419 70.4067 11.1426 63.7539C17.2619 57.0783 24.7231 53.3052 33.6055 52.3799L34.6963 52.2666L35.1875 51.2852C38.9279 43.8044 44.3367 37.8827 51.4424 33.4883C58.5385 29.0999 66.3757 26.9023 75 26.9023Z"
+                        fill="url(#paint0_linear_4_36)"
+                        stroke="url(#paint1_linear_4_36)"
+                    />
+                    <defs>
+                        <linearGradient
+                            id="paint0_linear_4_36"
+                            x1="67.5"
+                            y1="24.375"
+                            x2="118"
+                            y2="125"
+                            gradientUnits="userSpaceOnUse"
+                        >
+                            <stop offset="0.440026" stop-color="#677075" />
+                            <stop offset="1" stop-color="#4E555A" />
+                        </linearGradient>
+                        <linearGradient
+                            id="paint1_linear_4_36"
+                            x1="61"
+                            y1="30"
+                            x2="108"
+                            y2="125"
+                            gradientUnits="userSpaceOnUse"
+                        >
+                            <stop stop-color="#798387" />
+                            <stop offset="1" stop-color="#5D656A" />
+                        </linearGradient>
+                    </defs>
+                </g>
+            </symbol>
+        </svg>
+        <div class="container">
+            <div class="content">
+                <h1 id="content__title">Weather Effects</h1>
+                <p id="content__text">Select one of the effects you want to look at.</p>
+                <div class="content__links">
+                    <button id="mainButton" type="button" class="content__link content__link--main none">Main</button>
+                    <button id="cloudButton" type="button" class="content__link content__link--cloudy">Clouds Fly</button>
+                    <button id="rainButton" type="button" class="content__link content__link--rain">Rain</button>
+                    <button id="thunderButton" type="button" class="content__link content__link--thunder">Thunderstorm</button>
+                </div>
+            </div>
+            <div class="controls none">
+                <button type="button" id="pauseBtn">Pause</button>
+                <button type="button" id="playBtn">Play</button>
+            </div>
+            <div class="flyingCloudsContainer"></div>
+            <canvas id="rain-canvas"></canvas>
+        </div>
+        <script src="scripts.js"></script>
+    </body>
+</html>
